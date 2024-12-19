@@ -13,7 +13,7 @@ Experimental; use with caution.
 Install
 -------
 
-# palisade
+# MIHCrypto
 
     brew install swig
     git clone https://github.com/clowwindy/M2Crypto.git
